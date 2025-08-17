@@ -1,0 +1,5 @@
+2025-07-21 12:13:51,506 - utils - WARNING - Request attempt 1 failed: 400 Client Error: Bad Request for url: https://www.binance.com/bapi/composite/v1/public/cms/article/list/query
+2025-07-21 12:13:52,857 - utils - WARNING - Request attempt 2 failed: 400 Client Error: Bad Request for url: https://www.binance.com/bapi/composite/v1/public/cms/article/list/query
+2025-07-21 12:13:55,180 - utils - WARNING - Request attempt 3 failed: 400 Client Error: Bad Request for url: https://www.binance.com/bapi/composite/v1/public/cms/article/list/query
+2025-07-21 12:13:55,180 - utils - ERROR - All 3 attempts failed for https://www.binance.com/bapi/composite/v1/public/cms/article/list/query
+2025-07-21 12:13:55,181 - exchanges.binance - WARNING - Could not check Binance announcements: 400 Client Error: Bad Request for url: https://www.binance.com/bapi/composite/v1/public/cms/article/list/query
